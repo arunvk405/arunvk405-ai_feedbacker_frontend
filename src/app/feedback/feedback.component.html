@@ -1,0 +1,13 @@
+<div class="container">
+  <h2>AI Feedback Analyzer</h2>
+
+  <textarea [(ngModel)]="feedbackText" placeholder="Enter feedback..."></textarea>
+  <button (click)="analyzeFeedback()">Analyze</button>
+
+  <div *ngIf="loading" class="loading">Analyzing...</div>
+
+  <div *ngIf="result" class="result">
+    <h3>AI Analysis:</h3>
+    <p>{{ result }}</p>
+  </div>
+</div>
